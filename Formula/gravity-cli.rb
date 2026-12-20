@@ -1,15 +1,15 @@
 class GravityCli < Formula
   desc "Command-line access to Gravity notes for AI agents and scripts."
   homepage "https://gravitynotes.app"
-  version "0.9.0"
+  version "0.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/tristanmanchester/homebrew-tap/releases/download/gravity-cli-v0.9.0/gravity-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "84ecc75b388bd61a6281ba8a6e7c2ec11009ad1effc9847dcb6d9407ad5c219f"
+      url "https://github.com/tristanmanchester/homebrew-tap/releases/download/gravity-cli-v0.10.0/gravity-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "fa2929a5a66dcdd0c9f9c9b1aa0331c0b1f3cfedbd512790c9ee2e635eb8a93d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/tristanmanchester/homebrew-tap/releases/download/gravity-cli-v0.9.0/gravity-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "fba07523e0aae00d0665f288fa98756b57392a5d90633898f0d1b62490225933"
+      url "https://github.com/tristanmanchester/homebrew-tap/releases/download/gravity-cli-v0.10.0/gravity-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "67a3fa86f3a10ead4eaf581228f3a2c7079aeb09f6d881f6bf4aabce5c542f04"
     end
   end
   license "UNLICENSED"
